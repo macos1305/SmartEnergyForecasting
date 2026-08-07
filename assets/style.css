@@ -1,0 +1,18 @@
+div[data-testid="stMetric"]{
+    background:#1E293B;
+    border-radius:18px;
+    padding:20px;
+    border:1px solid #334155;
+}
+
+div[data-testid="stMetricLabel"]{
+    color:#94A3B8;
+    font-size:16px;
+    font-weight:600;
+}
+
+div[data-testid="stMetricValue"]{
+    color:white;
+    font-size:34px;
+    font-weight:700;
+}

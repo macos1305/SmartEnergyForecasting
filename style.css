@@ -1,0 +1,27 @@
+.stApp{
+    background:#F8FAFC;
+}
+
+/* Sidebar */
+
+section[data-testid="stSidebar"]{
+    background:#0F172A;
+}
+
+section[data-testid="stSidebar"] *{
+    color:white;
+}
+
+/* Metric Cards */
+
+div[data-testid="metric-container"]{
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:18px;
+
+    box-shadow:0 4px 20px rgba(0,0,0,.08);
+
+}
