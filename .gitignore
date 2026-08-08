@@ -1,0 +1,27 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Environment
+.env
+
+# ML models
+*.pkl
+*.h5
+*.keras
+*.pt
+*.pth
+
+# Datasets
+data/*.csv
+
+# AutoGluon
+models/autogluon_model/
+
+# Generated results
+results/*.csv
+*.npy
